@@ -25,3 +25,27 @@ login password: P@ssw0rd
 
 # Use RSAT to manage Active Directory
 On AD02, within the Remote Server Administration Tools Feature, add File Service Tools and File Server Resource Manager Tools.  Make sure your are logged on to ad02 as your named domain administrative user.
+
+Add FS01 to All Servers
+
+On AD02, create the following OU Structure:
+* Create a new Global security group (Sales-Users) in the Groups OU. 
+* Create two users (Bob and Alice) as standard domain users, in the new SYS255\Users OU
+* Add Alice to the Sales-Users group
+create an orginizational unit called sys255
+
+
+# Use RSAT to add File Services to FS01 and create a Sales Users share
+On AD02, Use the Add Roles and Features option on FS01
+
+Run the following command on fs01 to open the firewall for managing the File Server
+"netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes"
+
+On AD02, Connect to FS01 using File Server Resource Manager to test the command just ran above.  Make sure to select Files and Storage Services -> Servers.
+
+
+Create a new share on FS01 using Server Manager
+Launch Server Manager and create a New Share
+Choose the SMB Quick Share option.
+Choose the fs01 server, and leave the Select by volume options alone.
+Create a share named Sales, & take note of the Local and Remote paths to the share:
