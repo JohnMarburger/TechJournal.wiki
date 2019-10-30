@@ -8,3 +8,8 @@ Push this file to linux using scp
 Deliverable 2.  Pull the /etc/passwd file from linux to ad02 using scp or pscp, and provide a screenshot showing the /etc/passwd on ad02.
 
 
+`scp root@10.0.5.109:/root/test.txt .`(used an IP address here because DHCP was down)
+
+
+scp works for linux-to-linux transfer.  Here's the output of ifconfig on fw1 being sent to linux.  It is followed up by a remote ssh command from fw1 to linux to list the last 3 lines in the transferred file (You will need to enter the fw01 bash shell using option 8):
+`ifconfig > fw1.ifconfig`
