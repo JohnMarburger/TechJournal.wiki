@@ -13,3 +13,9 @@ Deliverable 2.  Pull the /etc/passwd file from linux to ad02 using scp or pscp, 
 
 scp works for linux-to-linux transfer.  Here's the output of ifconfig on fw1 being sent to linux.  It is followed up by a remote ssh command from fw1 to linux to list the last 3 lines in the transferred file (You will need to enter the fw01 bash shell using option 8):
 `ifconfig > fw1.ifconfig`
+
+`head -n 3 fw1.ifconfig`
+`scp fw1.ifconfig root@10.0.5.109:/temp`
+
+
+Python and other scripting languages can be leveraged to enable ad-hoc http file transfer.  Here we are creating a simple python based http server on dhcp02:8009.
