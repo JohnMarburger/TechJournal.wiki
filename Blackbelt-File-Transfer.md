@@ -7,3 +7,4 @@ Push this file to linux using scp
 `
 Deliverable 2.  Pull the /etc/passwd file from linux to ad02 using scp or pscp, and provide a screenshot showing the /etc/passwd on ad02.
 
+
