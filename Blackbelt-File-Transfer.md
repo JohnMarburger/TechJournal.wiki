@@ -30,4 +30,8 @@ Copying things to and from a Windows Server is not that complex.  The mysterious
 
 If not logged in with sufficient privileges, then the user is prompted to enter elevated credentials
 
-
+Invoke a remote powershell session from ad02 to fs01.
+Do this via the AD server manager
+then pull a test file from the web via curl
+`curl -o test https://champlain.edu`
+check the file by `more ./test`
