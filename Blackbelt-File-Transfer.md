@@ -25,3 +25,9 @@ type the following:
 * `sudo firewall-cmd --add-port 8009/tcp  --permanent`
 * `sudo firewall-cmd --reload`
 * `python -m SimpleHTTPServer 8009`
+
+Copying things to and from a Windows Server is not that complex.  The mysterious hidden share C$ can help.  The following screenshot shows a Windows user navigating to a hidden share on ad02.  
+
+If not logged in with sufficient privileges, then the user is prompted to enter elevated credentials
+
+
