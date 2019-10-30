@@ -22,7 +22,6 @@ Python and other scripting languages can be leveraged to enable ad-hoc http file
 
 goto the ad server
 type the following:
-`sudo firewall-cmd --add-port 8009/tcp  --permenent
-sudo firewall-cmd --reload
-python -m SimpleHTTPServer 8009
-`
+`sudo firewall-cmd --add-port 8009/tcp  --permenent`
+`sudo firewall-cmd --reload`
+`python -m SimpleHTTPServer 8009`
