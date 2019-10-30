@@ -35,3 +35,5 @@ Do this via the AD server manager
 then pull a test file from the web via curl
 `curl -o test https://champlain.edu`
 check the file by `more ./test`
+# Investigate the Copy-Item and Get-Content commands
+`Copy-Item -Path .\tasklist.txt -Destination \\fs01-john\C$`
