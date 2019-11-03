@@ -18,4 +18,9 @@ On vSphere the default root password for web01 is Ch@mpl@1n!19
 create a new user
 `useradd sudo` and then do `passwd sudo` and change the password
 # install httpd using yum
-`yum install httpd` and then start it by `systemctl enable httpd` and `systemctl start httpd`
+`yum install httpd` 
+Figure out how to add ports 80/tcp & 443/tcp or the HTTP and HTTPS defined services to your firewall.  Don't forget to add rules permanently, and reload the firewall.
+`sudo firewall-cmd --zone=public --permanent --add-port=80/tcp`
+`sudo firewall-cmd --zone=public --permanent --add-port=443/tcp`[found guide here](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-firewalld-on-centos-7)
+# start httpd and enable it as a service
+`systemctl enable httpd && systemctl start httpd`
