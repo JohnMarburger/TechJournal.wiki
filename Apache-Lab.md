@@ -17,3 +17,5 @@ On vSphere the default root password for web01 is Ch@mpl@1n!19
 `nano /etc/ssh/sshd_config`
 create a new user
 `useradd sudo` and then do `passwd sudo` and change the password
+# install httpd using yum
+`yum install httpd` and then start it by `systemctl enable httpd` and `systemctl start httpd`
