@@ -6,10 +6,10 @@ Objectives:
 * Configure httpd
 * Join web01 to the domain
 
-1.On AD02 install putty
-2.Set web02's ip address to be IP 10.0.5.4 and its vSphere Network (SYS255-LAN-yourname)
-3.set web02's hostname to: "web01-yourname"
-4.create a user named sudo "useradd sudo"
+* On AD02 install putty
+* Set web02's ip address to be IP 10.0.5.4 and its vSphere Network (SYS255-LAN-yourname)
+* set web02's hostname to: "web01-yourname"
+* create a user named sudo "useradd sudo"
 
 On vSphere the default root password for web01 is Ch@mpl@1n!19
 1. launch the web console on web01-john
