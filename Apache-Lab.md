@@ -24,3 +24,5 @@ Figure out how to add ports 80/tcp & 443/tcp or the HTTP and HTTPS defined servi
 `sudo firewall-cmd --zone=public --permanent --add-port=443/tcp`[found guide here](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-firewalld-on-centos-7)
 # start httpd and enable it as a service
 `systemctl enable httpd && systemctl start httpd`
+
+# Go ahead and remove the welcome.conf file referenced in the message and add a new file to /var/www/html/ called index.html.  Add a welcome message including your hostname.  Make sure you restart httpd, after you remove welcome.conf .
