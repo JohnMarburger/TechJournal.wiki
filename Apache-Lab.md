@@ -26,3 +26,13 @@ Figure out how to add ports 80/tcp & 443/tcp or the HTTP and HTTPS defined servi
 `systemctl enable httpd && systemctl start httpd`
 
 # Go ahead and remove the welcome.conf file referenced in the message and add a new file to /var/www/html/ called index.html.  Add a welcome message including your hostname.  Make sure you restart httpd, after you remove welcome.conf .
+
+# Install php `yum install php`
+`touch index.php`
+and then nano it as seen in the lab
+# Install realmd
+`sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+# Join the domain
+`realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
+realm list
+`
